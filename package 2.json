@@ -1,0 +1,6 @@
+{
+  "name": "flightdeck-studio",
+  "private": true,
+  "scripts": { "dev": "sanity dev", "build": "sanity build", "deploy": "sanity deploy" },
+  "dependencies": { "sanity": "^3", "react": "^18", "react-dom": "^18" }
+}

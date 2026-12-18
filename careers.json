@@ -1,0 +1,16 @@
+[
+  {"id": "commercial-pilot", "title": "Commercial Pilot", "summary": "A commercial pilot is licensed to fly for hire or reward. It is the broad category that covers airline, cargo, charter and many other flying jobs.",
+   "points": ["Usually begins with a Commercial Pilot Licence (CPL) after the required ground exams, flying hours and a medical.", "Roles range from airline and cargo flying to charter, aerial work and corporate aviation.", "Different roles ask for different ratings and experience."]},
+  {"id": "airline-pilot", "title": "Airline Pilot", "summary": "Airline pilots fly scheduled passenger or cargo services as first officers and later captains.",
+   "points": ["Airlines set their own hiring requirements, which can include type ratings, minimum hours and assessments.", "Progression from first officer to captain depends on experience, company needs and assessments.", "Check each airline's own careers page for current requirements."]},
+  {"id": "flight-instructor", "title": "Flight Instructor", "summary": "Flight instructors teach others to fly. Many pilots work as instructors to build hours and experience.",
+   "points": ["Requires an instructor rating on top of a pilot licence.", "Builds strong fundamentals, because you teach what you know.", "Work is usually based at flying training organisations."]},
+  {"id": "cadet-programmes", "title": "Cadet Pilot Programmes", "summary": "Some airlines and training organisations run structured programmes that take people with little or no flying experience through training towards an airline career.",
+   "points": ["Eligibility, cost, selection steps and outcomes differ between programmes.", "Read the terms carefully, including costs and what the programme does and does not guarantee.", "Be cautious of any programme that promises a job."]},
+  {"id": "pilot-licensing", "title": "Pilot Licensing", "summary": "A pilot's privileges are defined by their licences and ratings, issued by the national authority. In India that is the DGCA.",
+   "points": ["Common steps include the Student Pilot Licence, Private Pilot Licence, Commercial Pilot Licence and, later, the Airline Transport Pilot Licence.", "Each step has its own age, education, medical, ground exam and flying experience requirements.", "Always confirm current requirements on the DGCA website, since rules can change."]},
+  {"id": "training-pathways", "title": "Aviation Training Pathways", "summary": "There is more than one way to become a pilot. Pathways differ in cost, duration, structure and location.",
+   "points": ["Compare modular and integrated training, and training in India versus abroad.", "Ask any training provider about approvals, aircraft, instructors and total cost.", "Speak to current students and licensed pilots before committing."]},
+  {"id": "international-opportunities", "title": "International Aviation Opportunities", "summary": "Flying careers can cross borders, but licences and work rights are national matters.",
+   "points": ["A licence issued in one country usually has to be converted or validated to be used in another.", "Work permits and immigration rules apply separately from aviation rules.", "Requirements vary by country and change over time. Check the destination authority directly."]}
+]

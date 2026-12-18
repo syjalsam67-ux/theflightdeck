@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "air-navigation", "name": "Air Navigation", "dgca": true, "icon": "compass",
+    "short": "Charts, position fixing, instruments and how aircraft find their way.",
+    "intro": "Air Navigation covers how a pilot knows where the aircraft is and how to get it where it needs to go: the shape of the Earth, charts, direction, time, wind, and the radio and satellite aids used along the way.",
+    "topics": ["The Earth: latitude, longitude, distance and time", "Charts and map projections", "Direction: true, magnetic and compass headings", "Dead reckoning and the wind triangle", "Radio navigation aids (VOR, NDB, DME, ILS)", "Satellite and inertial navigation", "Flight planning basics"],
+    "terms": [
+      {"t": "Great circle", "d": "The shortest path between two points on the surface of a sphere."},
+      {"t": "Variation", "d": "The angle between true north and magnetic north at a given place."},
+      {"t": "Deviation", "d": "Compass error caused by magnetic fields within the aircraft itself."},
+      {"t": "VOR", "d": "VHF Omnidirectional Range: a ground radio beacon that gives an aircraft its bearing from the station."}
+    ]
+  },
+  {
+    "slug": "aviation-meteorology", "name": "Aviation Meteorology", "dgca": true, "icon": "cloud",
+    "short": "Weather systems, hazards and reading the sky as a pilot does.",
+    "intro": "Aviation Meteorology explains the atmosphere and the weather a pilot meets: how pressure, temperature and wind behave, how clouds and fronts form, which conditions are hazardous, and how to read aviation weather reports and charts.",
+    "topics": ["The atmosphere and the International Standard Atmosphere", "Pressure, temperature and density", "Wind and global circulation", "Clouds and precipitation", "Air masses and fronts", "Thunderstorms, icing and turbulence", "Reading METARs, TAFs and weather charts"],
+    "terms": [
+      {"t": "ISA", "d": "International Standard Atmosphere: a reference model that starts at 15 °C and 1013.25 hPa at mean sea level."},
+      {"t": "METAR", "d": "A routine aviation weather report for an aerodrome."},
+      {"t": "TAF", "d": "Terminal Aerodrome Forecast: a forecast of expected weather at an aerodrome."},
+      {"t": "Lapse rate", "d": "The rate at which temperature changes with height."}
+    ]
+  },
+  {
+    "slug": "air-regulations", "name": "Air Regulations", "dgca": true, "icon": "doc",
+    "short": "The rules, licences and procedures that keep flying safe and orderly.",
+    "intro": "Air Regulations is the rulebook of aviation: who may fly, what they may fly, where, and under what conditions. It draws on international standards from ICAO and the national rules that apply in India.",
+    "topics": ["The structure of international and Indian aviation regulation", "Licensing and ratings", "Rules of the air", "Airspace classification", "Air traffic services", "Aerodromes", "Accident and incident reporting"],
+    "terms": [
+      {"t": "ICAO", "d": "International Civil Aviation Organization: the UN agency that sets international standards for civil aviation."},
+      {"t": "DGCA", "d": "Directorate General of Civil Aviation: India's civil aviation regulator."},
+      {"t": "NOTAM", "d": "A notice to airmen about the establishment of, or a change to, a facility, service, procedure or hazard."},
+      {"t": "Controlled airspace", "d": "Airspace in which air traffic control service is provided according to the airspace classification."}
+    ]
+  },
+  {
+    "slug": "technical-general", "name": "Technical General", "dgca": true, "icon": "gear",
+    "short": "Aircraft structures, engines, systems and the principles of flight.",
+    "intro": "Technical General looks at the aircraft itself: how wings create lift, how structures and engines work, and how the systems and instruments on board support safe flight.",
+    "topics": ["Principles of flight and aerodynamics", "Airframes and structures", "Piston and turbine engines", "Propellers", "Flight instruments", "Electrical, hydraulic and fuel systems", "Aircraft performance basics"],
+    "terms": [
+      {"t": "Lift", "d": "The aerodynamic force that acts at right angles to the airflow and supports the aircraft in flight."},
+      {"t": "Drag", "d": "The aerodynamic force that opposes the aircraft's motion through the air."},
+      {"t": "Angle of attack", "d": "The angle between the wing's chord line and the oncoming airflow."},
+      {"t": "Stall", "d": "A loss of lift that occurs when the wing exceeds its critical angle of attack."}
+    ]
+  },
+  {
+    "slug": "radio-telephony", "name": "Radio Telephony (RTR)", "dgca": true, "icon": "mic",
+    "short": "Phraseology and communication procedures used between pilots and controllers.",
+    "intro": "Radio Telephony is the discipline of clear, standard communication between pilots and air traffic services: the phonetic alphabet, standard phraseology, call signs and the procedures for routine and emergency calls.",
+    "topics": ["The phonetic alphabet and numbers", "Radio procedures and call signs", "Standard phraseology", "Read-back requirements", "Urgency and distress communications", "VHF radio basics"],
+    "terms": [
+      {"t": "Mayday", "d": "The spoken signal for distress: grave and imminent danger requiring immediate assistance."},
+      {"t": "Pan-Pan", "d": "The spoken signal for urgency: a serious situation that is not yet distress."},
+      {"t": "Read-back", "d": "Repeating key parts of an instruction back to the controller to confirm it was understood."},
+      {"t": "Squawk", "d": "The four-digit code a pilot sets on the transponder when asked by air traffic control."}
+    ]
+  },
+  {
+    "slug": "aviation-fundamentals", "name": "Aviation Fundamentals", "dgca": false, "icon": "plane",
+    "short": "Start here: core concepts, terminology and how the aviation world fits together.",
+    "intro": "Aviation Fundamentals is the starting point for newcomers: the parts of an aircraft, how airports and air traffic control fit together, and the everyday vocabulary of the industry.",
+    "topics": ["A short history of flight", "The parts of an aircraft", "How airports operate", "Air traffic control in plain language", "Aviation terminology", "An overview of aviation careers", "Human factors: why people matter in safe flight"],
+    "terms": [
+      {"t": "Fuselage", "d": "The main body of an aircraft, which holds the crew, passengers and cargo."},
+      {"t": "Aileron", "d": "A hinged surface on the wing's trailing edge that controls roll."},
+      {"t": "Elevator", "d": "A hinged surface on the tail that controls pitch."},
+      {"t": "Rudder", "d": "A hinged surface on the vertical tail that controls yaw."}
+    ]
+  }
+]
